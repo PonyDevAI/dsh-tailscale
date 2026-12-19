@@ -440,7 +440,7 @@ plugins/dsh-tailscale/
   "name": "@ponydev/dsh-tailscale",
   "version": "0.1.0",
   "type": "module",
-  "engines": { "dsh": ">=0.2.0-rc.2 <0.3.0", "node": ">=22.5" },
+  "engines": { "dsh": ">=0.2.0-rc.2 <0.4.0-0", "node": ">=22.5" },
   "exports": { ".": "./lib/index.js", "./client": "./lib/client.js" },
   "files": ["lib", "cordis.patch.yml", "README.md", "CHANGELOG.md", "LICENSE"],
   "dsh": {
