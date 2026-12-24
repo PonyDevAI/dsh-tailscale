@@ -1,6 +1,6 @@
 {
   "name": "@ponydev/dsh-tailscale",
-  "version": "0.2.9",
+  "version": "0.2.10",
   "description": "DSH Web 插件：把 DSH Web GUI 发布到 tailnet（远程入口），并把 tailnet 设备与可达性暴露为 ctx.tailscale 服务，供其他插件消费",
   "keywords": [
     "dsh",
@@ -24,6 +24,8 @@
   "type": "module",
   "files": [
     "lib",
+    "locale",
+    "icon.svg",
     "cordis.patch.yml",
     "docs/*.md",
     "README.md",
@@ -35,7 +37,9 @@
   ],
   "exports": {
     ".": "./lib/index.js",
-    "./client": "./lib/client.js"
+    "./client": "./lib/client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
   },
   "engines": {
     "dsh": ">=0.2.0-rc.2 <0.4.0-0",

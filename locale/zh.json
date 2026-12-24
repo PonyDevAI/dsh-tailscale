@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Tailscale 远程入口",
+    "description": "把 DSH Web GUI 发布到 tailnet 作为远程入口，并在「设置 → Tailscale」完成检测、安装、登录与 hostname 配置；同时提供 ctx.tailscale 服务给其他插件。"
+  }
+}

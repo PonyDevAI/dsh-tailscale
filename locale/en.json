@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Tailscale remote access",
+    "description": "Publishes the DSH Web GUI to your tailnet as a remote entry, with guided setup in Settings → Tailscale and a ctx.tailscale service for other plugins."
+  }
+}
