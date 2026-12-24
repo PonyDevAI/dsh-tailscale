@@ -1,12 +1,20 @@
 <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Tailscale mark: official geometry from tailscale/tailscale client/web/src/assets/icons/tailscale-icon.svg (BSD-3-Clause, © Tailscale Inc.), rescaled to 36×36. -->
   <defs>
-    <linearGradient id="dsh-ts-net" x1="7" y1="7" x2="29" y2="29" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#9C8BF2"/>
-      <stop offset="1" stop-color="#5E72DC"/>
+    <linearGradient id="dsh-ts-mark" x1="4" y1="4" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6E9BFF"/>
+      <stop offset="1" stop-color="#3E5FDB"/>
     </linearGradient>
   </defs>
-  <path d="M9 26 18 8l9 18H9Z" stroke="url(#dsh-ts-net)" stroke-width="2.2" stroke-linejoin="round"/>
-  <circle cx="9" cy="26" r="2.8" fill="url(#dsh-ts-net)"/>
-  <circle cx="18" cy="8" r="2.8" fill="url(#dsh-ts-net)"/>
-  <circle cx="27" cy="26" r="2.8" fill="url(#dsh-ts-net)"/>
+  <g fill="url(#dsh-ts-mark)">
+    <circle cx="5.36" cy="5.12" r="4.25" opacity=".25"/>
+    <circle cx="18.12" cy="5.12" r="4.25" opacity=".25"/>
+    <circle cx="30.73" cy="5.12" r="4.25" opacity=".25"/>
+    <circle cx="5.36" cy="17.81" r="4.25"/>
+    <circle cx="18.12" cy="17.81" r="4.25"/>
+    <circle cx="30.73" cy="17.81" r="4.25"/>
+    <circle cx="5.36" cy="30.73" r="4.25" opacity=".25"/>
+    <circle cx="18.12" cy="30.73" r="4.25"/>
+    <circle cx="30.73" cy="30.73" r="4.25" opacity=".25"/>
+  </g>
 </svg>

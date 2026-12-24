@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## 0.2.11 — 2026-12-24
+
+### 变更
+- 插件图标改用 **Tailscale 官方标志**（官方 `tailscale/tailscale` 仓库 `client/web/src/assets/icons/tailscale-icon.svg` 的 3×3 圆点几何，BSD-3-Clause，© Tailscale Inc.，按 36×36 重绘）；README 补充图标署名与商标说明。
+
 ## 0.2.10 — 2026-12-24
 
 ### 变更

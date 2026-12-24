@@ -198,6 +198,10 @@ npm pack --dry-run    # 发布内容检查
 - **发布流程（tag 触发自动发布，OIDC 无 token）**：[RELEASE.md](RELEASE.md)
 - 架构与阶段计划：[docs/DESIGN.md](docs/DESIGN.md)
 
+## 图标
+
+插件图标使用 Tailscale 官方标志（[tailscale/tailscale](https://github.com/tailscale/tailscale) 的 `client/web/src/assets/icons/tailscale-icon.svg`，BSD-3-Clause，© Tailscale Inc.），按 36×36 重绘官方 3×3 圆点几何。仅用于标识本插件与 Tailscale 的集成，不代表 Tailscale 官方认可或关联。
+
 ## License
 
 [MIT](LICENSE)
